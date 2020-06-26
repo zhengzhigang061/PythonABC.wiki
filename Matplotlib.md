@@ -17,8 +17,10 @@ Matplotlib库的介绍
         2、同时控制X,Y轴点的绘制
             import matplotlib.pyplot as plt
             plt.plot([0, 2, 4, 6, 8], [3, 1, 4, 5, 2]) # plt.plot(x,y)当有两个以上参数时，按照X轴和Y轴顺序绘制数据点。
-            plt.ylabel("Grade")
-            plt.axis([-1, 10, 0, 6]) #设定横纵坐标尺度，[-1,10]表示X轴的坐标起始于-1，终止于10；[0,6]表示Y轴的坐标起始于0，终止于6
+            plt.ylabel("Grade")            
+            #设定横纵坐标尺度，[-1,10]表示X轴的坐标起始于-1，终止于10；
+            #[0,6]表示Y轴的坐标起始于0，终止于6
+            plt.axis([-1, 10, 0, 6])
             plt.show()
 ![](https://github.com/zhengzhigang061/PythonABC/blob/images/matplotlib_example_2.png)
 
@@ -46,3 +48,5 @@ Matplotlib库的介绍
             plt.plot(a, np.cos(2*np.pi*a), 'r--')
             plt.show()
 ![](https://github.com/zhengzhigang061/PythonABC/blob/images/matplotlib_example_3.png)
+
+        4、pyplot的plot()函数
